@@ -37,7 +37,7 @@ The easiest way to deploy this Next.js application is to use the **Vercel Platfo
 
 Click the button below to instantly clone and deploy this repository to your own Vercel account:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fjvstin47%2FPjj-fruits-demo-website-)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fjvstin47%2FABC-fruits)
 
 *Note: Deployment is completely free for personal/hobby projects and takes less than 60 seconds.*
 
@@ -47,8 +47,8 @@ To run this project locally on your machine:
 
 **1. Clone the repository:**
 ```bash
-git clone https://github.com/jvstin47/Pjj-fruits-demo-website-.git
-cd Pjj-fruits-demo-website-
+git clone https://github.com/jvstin47/ABC-fruits.git
+cd ABC-fruits
 ```
 
 **2. Install dependencies:**
