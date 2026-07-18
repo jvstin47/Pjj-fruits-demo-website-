@@ -9,7 +9,7 @@ export default function ProductModal({ product, isOpen, onClose }) {
   if (!product) return null;
 
   const handleWhatsAppInquiry = () => {
-    const message = `Hello PJJ Fruits, I would like to instantly inquire about wholesale availability for ${product.name}.`;
+    const message = `Hello ABC Fruits, I would like to instantly inquire about wholesale availability for ${product.name}.`;
     const encodedMessage = encodeURIComponent(message);
     const phoneNumber = "1234567890"; // Placeholder number
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;

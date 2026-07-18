@@ -46,7 +46,7 @@ export default function About() {
           >
             <img
               src="/gallery/orchard_people.jpg"
-              alt="PJJ Fruits quality fresh produce"
+              alt="ABC Fruits quality fresh produce"
               className="w-full h-[400px] lg:h-[500px] object-cover hover:scale-105 transition-transform duration-1000"
             />
             <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(47,62,46,0.2), transparent)" }} />
@@ -87,13 +87,13 @@ export default function About() {
 
           <motion.p variants={item} className="text-lg leading-relaxed mb-4"
             style={{ color: "rgba(47,62,46,0.65)", fontFamily: "Inter, sans-serif" }}>
-            Founded by Mr. P.J. Johnson in 1988, PJJ Fruits is a renowned name in the Indian seasonal
+            Founded in 1988, ABC Fruits is a renowned name in the Indian seasonal
             fruit market. Our passion for delivering the freshest fruits continues to drive us forward —
             from our roots in Pala, Kerala, to markets across India and Dubai.
           </motion.p>
           <motion.p variants={item} className="text-lg leading-relaxed mb-10"
             style={{ color: "rgba(47,62,46,0.55)", fontFamily: "Inter, sans-serif" }}>
-            At PJJ Fruits, we believe that <em className="not-italic font-semibold" style={{ color: "#006e1e" }}>good thoughts bear good fruits.</em> Our
+            At ABC Fruits, we believe that <em className="not-italic font-semibold" style={{ color: "#006e1e" }}>good thoughts bear good fruits.</em> Our
             commitment to quality has made us a trusted partner for supermarkets, malls, hotels, airlines, and distributors worldwide.
           </motion.p>
 

@@ -10,7 +10,7 @@ export function CartProvider({ children }) {
   // Load from local storage
   useEffect(() => {
     try {
-      const saved = localStorage.getItem("pjj_cart");
+      const saved = localStorage.getItem("abc_cart");
       if (saved) {
         setCartItems(JSON.parse(saved));
       }
@@ -21,7 +21,7 @@ export function CartProvider({ children }) {
 
   // Save to local storage
   useEffect(() => {
-    localStorage.setItem("pjj_cart", JSON.stringify(cartItems));
+    localStorage.setItem("abc_cart", JSON.stringify(cartItems));
   }, [cartItems]);
 
   const addToCart = (product) => {

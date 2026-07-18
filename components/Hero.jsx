@@ -104,9 +104,9 @@ export default function Hero() {
               className="flex flex-col items-center gap-5"
             >
               <span className="text-5xl font-bold tracking-tight flex items-center" style={{ fontFamily: 'Poppins, sans-serif' }}>
-                <span style={{ color: '#E63946' }}>P</span>
-                <span style={{ color: '#D4AF37' }}>J</span>
-                <span style={{ color: '#3FAE49' }}>J</span>
+                <span style={{ color: '#E63946' }}>A</span>
+                <span style={{ color: '#D4AF37' }}>B</span>
+                <span style={{ color: '#3FAE49' }}>C</span>
                 <span className="ml-2 text-white">FRUITS</span>
               </span>
               <motion.p

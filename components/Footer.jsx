@@ -46,9 +46,9 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-4">
             <span className="text-3xl font-bold tracking-tight mb-6 flex items-center" style={{ fontFamily: 'Poppins, sans-serif' }}>
-              <span style={{ color: '#E63946' }}>P</span>
-              <span style={{ color: '#D4AF37' }}>J</span>
-              <span style={{ color: '#3FAE49' }}>J</span>
+              <span style={{ color: '#E63946' }}>A</span>
+              <span style={{ color: '#D4AF37' }}>B</span>
+              <span style={{ color: '#3FAE49' }}>C</span>
               <span className="ml-2 text-white">FRUITS</span>
             </span>
             <p className="text-sm leading-relaxed mb-8" style={{ color: "rgba(255,255,255,0.38)", fontFamily: "Inter, sans-serif" }}>
@@ -94,7 +94,7 @@ export default function Footer() {
                 <span className="text-base">📞</span> +91 99 4700 5155
               </a>
               <p className="flex items-center gap-3 text-sm" style={{ color: "rgba(255,255,255,0.35)", fontFamily: "Inter, sans-serif" }}>
-                <span className="text-base">📍</span> P.J.J Building, Pala, Kottayam — 686575
+                <span className="text-base">📍</span> ABC Building, Pala, Kottayam — 686575
               </p>
             </div>
 
@@ -113,7 +113,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-6 text-xs"
           style={{ borderTop: "1px solid rgba(255,255,255,0.05)", color: "rgba(255,255,255,0.22)", fontFamily: "Nunito Sans, sans-serif" }}>
-          <p>© {new Date().getFullYear()} PJJ FRUITS CO. ALL RIGHTS RESERVED. · PALA, KERALA, INDIA</p>
+          <p>© {new Date().getFullYear()} ABC FRUITS CO. ALL RIGHTS RESERVED. · PALA, KERALA, INDIA</p>
           <div className="flex gap-8 uppercase tracking-widest">
             {["Privacy", "Terms", "ISO 9001:2015"].map((t) => (
               <a key={t} href="#" className="transition-colors hover:text-sun-gold"

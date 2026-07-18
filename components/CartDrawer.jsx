@@ -10,7 +10,7 @@ export default function CartDrawer() {
     if (cartItems.length === 0) return;
     
     // Format cart items for WhatsApp message
-    let message = "Hello PJJ Fruits, I would like to request a bulk quote for the following items:\n\n";
+    let message = "Hello ABC Fruits, I would like to request a bulk quote for the following items:\n\n";
     cartItems.forEach((item, index) => {
       message += `${index + 1}. ${item.name} - Qty: ${item.quantity}\n`;
     });

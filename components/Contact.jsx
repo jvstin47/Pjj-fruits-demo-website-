@@ -21,8 +21,8 @@ export default function Contact() {
 
   const contactInfo = [
     { icon: "📞", label: "WhatsApp / Direct", value: "+91 99 4700 5155" },
-    { icon: "✉️", label: "Email Inquiry", value: "info@pjjfruits.com" },
-    { icon: "📍", label: "Headquarters", value: "P.J.J Building, Near River View Road, Pala, Kottayam — 686575, Kerala, India" },
+    { icon: "✉️", label: "Email Inquiry", value: "info@abcfruits.com" },
+    { icon: "📍", label: "Headquarters", value: "ABC Building, Near River View Road, Pala, Kottayam — 686575, Kerala, India" },
   ];
 
 

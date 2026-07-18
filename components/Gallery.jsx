@@ -95,7 +95,7 @@ export default function Gallery() {
             initial={{ opacity: 0, y: 20 }}
             animate={headerInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
-            className="text-pjj-green text-[11px] font-bold tracking-[0.25em] uppercase block mb-4"
+            className="text-abc-green text-[11px] font-bold tracking-[0.25em] uppercase block mb-4"
             style={{ fontFamily: "var(--font-nunito)" }}
           >
             Visual Journey

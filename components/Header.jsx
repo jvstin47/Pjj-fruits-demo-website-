@@ -58,7 +58,7 @@ export default function Header() {
   };
 
   const handleWhatsAppQuote = () => {
-    const message = "Hello PJJ Fruits, I would like to request a bulk wholesale quote.";
+    const message = "Hello ABC Fruits, I would like to request a bulk wholesale quote.";
     const encodedMessage = encodeURIComponent(message);
     const phoneNumber = "1234567890"; // Placeholder
     window.open(`https://wa.me/${phoneNumber}?text=${encodedMessage}`, "_blank");
@@ -85,14 +85,14 @@ export default function Header() {
         >
           <nav className="flex items-center justify-between px-6 lg:px-10 py-3 max-w-7xl mx-auto">
             {/* Logo */}
-            <a href="#" className="flex items-center group" aria-label="PJJ Fruits home">
+            <a href="#" className="flex items-center group" aria-label="ABC Fruits home">
               <span 
                 className="text-2xl font-bold tracking-tight group-hover:scale-105 transition-transform duration-300 flex items-center"
                 style={{ fontFamily: 'Poppins, sans-serif' }}
               >
-                <span style={{ color: '#E63946' }}>P</span>
-                <span style={{ color: '#D4AF37' }}>J</span>
-                <span style={{ color: '#3FAE49' }}>J</span>
+                <span style={{ color: '#E63946' }}>A</span>
+                <span style={{ color: '#D4AF37' }}>B</span>
+                <span style={{ color: '#3FAE49' }}>C</span>
                 <span className="ml-1.5" style={{ color: scrolled ? '#2F3E2E' : '#FFFFFF' }}>FRUITS</span>
               </span>
             </a>
@@ -179,9 +179,9 @@ export default function Header() {
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           >
             <span className="text-4xl font-bold tracking-tight mb-4 flex items-center" style={{ fontFamily: 'Poppins, sans-serif' }}>
-              <span style={{ color: '#E63946' }}>P</span>
-              <span style={{ color: '#D4AF37' }}>J</span>
-              <span style={{ color: '#3FAE49' }}>J</span>
+              <span style={{ color: '#E63946' }}>A</span>
+              <span style={{ color: '#D4AF37' }}>B</span>
+              <span style={{ color: '#3FAE49' }}>C</span>
               <span className="ml-2 text-white">FRUITS</span>
             </span>
             {navLinks.map((link) => (
@@ -189,7 +189,7 @@ export default function Header() {
                 key={link.href}
                 href={link.href.startsWith("#") && pathname !== "/" ? `/${link.href}` : link.href}
                 onClick={(e) => handleNavigate(e, link.href)}
-                className="text-4xl font-light text-pjj-green"
+                className="text-4xl font-light text-abc-green"
                 style={{ fontFamily: "var(--font-poppins)" }}
                 whileHover={{ x: 10, color: "#D4AF37" }}
                 initial={{ opacity: 0, x: -20 }}
@@ -205,7 +205,7 @@ export default function Header() {
                 setMobileOpen(false);
                 setIsCartOpen(true);
               }}
-              className="text-2xl font-semibold text-left text-pjj-green mt-4 flex items-center gap-3"
+              className="text-2xl font-semibold text-left text-abc-green mt-4 flex items-center gap-3"
               style={{ fontFamily: "var(--font-poppins)" }}
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}

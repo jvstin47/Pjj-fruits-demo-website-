@@ -1,12 +1,12 @@
 import "./globals.css";
 import Providers from "@/components/Providers";
 export const metadata = {
-  title: "PJJ Fruits | Always Best, Always Fresh",
+  title: "ABC Fruits | Always Best, Always Fresh",
   description:
     "Premium international fruit export — bridging the world's finest orchards with global markets. Excellence since 1988.",
   keywords: ["premium fruits", "fruit export", "wholesale fruits", "fresh produce", "international supply"],
   openGraph: {
-    title: "PJJ Fruits | Always Best, Always Fresh",
+    title: "ABC Fruits | Always Best, Always Fresh",
     description: "Premium international fruit export — Excellence since 1988.",
     type: "website",
   },

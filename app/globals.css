@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 /* ─────────────────────────────────────────────────────────
-   PJJ FRUITS — Tailwind v4 CSS-first theme
+   ABC FRUITS — Tailwind v4 CSS-first theme
    ───────────────────────────────────────────────────────── */
 @theme inline {
   /* Brand Colors */
   --color-deep-forest:  #2F3E2E;
   --color-sun-gold:     #D4AF37;
-  --color-pjj-green:    #006e1e;
-  --color-pjj-light:    #3fae49;
+  --color-abc-green:    #006e1e;
+  --color-abc-light:    #3fae49;
   --color-cream:        #fbf9f3;
   --color-mist:         #f5f3ee;
 

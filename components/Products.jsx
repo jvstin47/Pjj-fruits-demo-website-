@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import ProductModal from "./ProductModal";
 
-// All 100% fruits — sourced from the real pjjfruits.com catalog
+// All 100% fruits — sourced from the real abcfruits.com catalog
 const featured = [
   { name: "Himalayan Apples", origin: "Himachal Pradesh", desc: "Mountain-crisp, naturally sweetened red & golden varieties.", grade: "Grade A++", img: "/products/apple_premium_1782924311052.jpg" },
   { name: "Nagpur Oranges", origin: "Maharashtra, India", desc: "The GI-tagged king of Indian oranges — rich, juicy & aromatic.", grade: "Grade A+", img: "/products/orange_premium_1782924325404.jpg" },
